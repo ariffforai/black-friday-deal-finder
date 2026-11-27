@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Real Black Friday 2026 Deals, Checked Today</title>
+<meta name="description" content="Black Friday 2026 deals checked by hand on Nov 27, 2026. Real prices at Amazon, Best Buy, Target and Walmart, with an honest verdict on each one.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">DB</span>
+      <div>
+        <h1>DealBeacon</h1>
+        <p class="tagline">Black Friday 2026 — deals checked by hand, today</p>
+      </div>
+    </div>
+    <p class="masthead-note">Every price was read on <strong>Nov 27, 2026</strong> in the source named on the deal. Prices move fast on Black Friday — confirm at checkout.</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="stats" id="stats" aria-label="Deal summary"></section>
+
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, e.g. AirPods…" autocomplete="off">
+    </label>
+    <div class="chip-row" id="chips" role="group" aria-label="Filter by category"></div>
+    <div class="select-row">
+      <label>Store
+        <select id="store-filter"></select>
+      </label>
+      <label>Min. discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Best discount first</option>
+          <option value="saving">Biggest saving first</option>
+          <option value="price">Lowest price first</option>
+          <option value="newlow">New lows first</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+  <section class="deal-grid" id="deal-grid" aria-label="Deals"></section>
+  <section class="detail" id="detail" hidden></section>
+
+  <section class="method">
+    <h2>How the verdicts work</h2>
+    <ul>
+      <li><span class="badge badge-new-low">New low</span> — the lowest price ever tracked for this item.</li>
+      <li><span class="badge badge-strong">Strong price</span> — a genuine cut, well under the usual price.</li>
+      <li><span class="badge badge-routine">Routine sale</span> — a small cut, or a price seen often before.</li>
+    </ul>
+    <p>Usual price is the list price the store or the deals source quoted. Discounts are computed from the two prices shown. Each deal names where its price was read and when — Nov 27, 2026.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DealBeacon is an independent deal roundup. Store names belong to their owners; links go to the store's own search for the product. Not affiliated with Amazon, Best Buy, Target or Walmart.</p>
+</footer>
+
+<script type="module" src="finder.js"></script>
+</body>
+</html>
